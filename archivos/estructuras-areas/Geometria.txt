@@ -1,0 +1,21 @@
+Nivel 1: Geometría Plana
+  Etapa 1: Puntos, rectas y planos
+  Etapa 2: Ángulos y su medición
+  Etapa 3: Triángulos y propiedades
+  Etapa 4: Cuadriláteros
+  Etapa 5: Círculos y circunferencias
+  Etapa 6: Perímetro y área
+  Etapa 7: Semejanza
+  Etapa 8: Teorema de Tales
+  Etapa 9: Teorema de Pitágoras
+  Etapa 10: Evaluación acumulativa
+
+Nivel 2: Geometría del Espacio
+Nivel 3: Trigonometría Geométrica
+Nivel 4: Geometría Analítica
+Nivel 5: Geometría Diferencial
+Nivel 6: Topología Básica
+Nivel 7: Geometría Algebraica Introductoria
+Nivel 8: Variedades Diferenciales
+Nivel 9: Geometría Riemanniana
+Nivel 10: Doctorado en Geometría (Investigación en Geometría Algebraica)

@@ -1,0 +1,21 @@
+Nivel 1: Probabilidad Básica
+  Etapa 1: Espacios muestrales
+  Etapa 2: Eventos y operaciones
+  Etapa 3: Probabilidad clásica
+  Etapa 4: Probabilidad frecuentista
+  Etapa 5: Reglas de adición
+  Etapa 6: Probabilidad condicional
+  Etapa 7: Independencia
+  Etapa 8: Teorema de Bayes
+  Etapa 9: Variables aleatorias discretas
+  Etapa 10: Evaluación acumulativa
+
+Nivel 2: Distribuciones Discretas
+Nivel 3: Variables Continuas
+Nivel 4: Distribuciones Continuas
+Nivel 5: Teoría de la Probabilidad
+Nivel 6: Procesos Estocásticos
+Nivel 7: Cadenas de Markov
+Nivel 8: Procesos de Poisson
+Nivel 9: Estadística Matemática
+Nivel 10: Doctorado en Probabilidad (Investigación en Procesos Estocásticos)

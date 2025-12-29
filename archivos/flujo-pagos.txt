@@ -1,0 +1,31 @@
+1. Usuario selecciona plan premium → Flutter UI
+2. App llama POST /api/v1/payments/create-intent
+3. Backend crea sesión en Stripe/MercadoPago
+4. Retorna client_secret o checkout_url
+5. Flutter inicia flow nativo de pago
+6. Webhook recibe confirmación → Backend actualiza estado
+7. Usuario recibe acceso premium inmediato
+
+1. USUARIO selecciona plan → FRONTEND
+      ↓
+2. POST /api/v1/payments/create-checkout-session
+      ↓
+3. BACKEND valida usuario y crea sesión en Stripe
+      ↓
+4. Retorna session_id y public_key
+      ↓
+5. FRONTEND inicia Stripe.js o SDK nativo
+      ↓
+6. USUARIO completa pago en modal de Stripe
+      ↓
+7. STRIPE envía webhook a BACKEND
+      ↓
+8. BACKEND procesa webhook:
+   - Verifica firma
+   - Actualiza estado de suscripción
+   - Desbloquea contenido premium
+   - Envía email de confirmación
+      ↓
+9. FRONTEND recibe confirmación vía WebSocket
+      ↓
+10. USUARIO accede inmediatamente a contenido premium

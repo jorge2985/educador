@@ -1,0 +1,21 @@
+- Nivel 1: Fundamentos (Secundaria Inicial)
+    - Etapa 1: Ortografía básica
+    - Etapa 2: Puntuación
+    - Etapa 3: Sustantivos y adjetivos
+    - Etapa 4: Verbos y conjugación
+    - Etapa 5: Estructuras simples
+    - Etapa 6: Lectura comprensiva
+    - Etapa 7: Redacción de párrafos
+    - Etapa 8: Coherencia y cohesión
+    - Etapa 9: Tipos de texto
+    - Etapa 10: Evaluación acumulativa
+
+- Nivel 2: Gramática Intermedia
+- Nivel 3: Sintaxis Avanzada
+- Nivel 4: Estilística y Retórica
+- Nivel 5: Análisis Literario
+- Nivel 6: Lingüística Aplicada
+- Nivel 7: Crítica Literaria
+- Nivel 8: Investigación en Lingüística
+- Nivel 9: Semiótica y Teoría del Discurso
+- Nivel 10: Doctorado en Filología Hispánica

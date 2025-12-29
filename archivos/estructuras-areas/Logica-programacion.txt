@@ -1,0 +1,21 @@
+Nivel 1: Fundamentos de Programación
+  Etapa 1: Variables y tipos
+  Etapa 2: Operadores y expresiones
+  Etapa 3: Estructuras condicionales
+  Etapa 4: Bucles y iteración
+  Etapa 5: Funciones y procedimientos
+  Etapa 6: Arrays y listas
+  Etapa 7: Manejo de strings
+  Etapa 8: Depuración básica
+  Etapa 9: Algoritmos simples
+  Etapa 10: Evaluación acumulativa
+
+Nivel 2: Programación Estructurada
+Nivel 3: Programación Orientada a Objetos
+Nivel 4: Estructuras de Datos
+Nivel 5: Patrones de Diseño
+Nivel 6: Programación Funcional
+Nivel 7: Paradigmas Avanzados
+Nivel 8: Programación Concurrente
+Nivel 9: Ingeniería de Software
+Nivel 10: Doctorado en Ciencias de la Computación

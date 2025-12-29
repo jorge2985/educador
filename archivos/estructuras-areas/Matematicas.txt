@@ -1,0 +1,21 @@
+Nivel 1: Aritmética Fundamental
+  Etapa 1: Sistema decimal
+  Etapa 2: Operaciones combinadas
+  Etapa 3: Fracciones básicas
+  Etapa 4: Decimales y porcentajes
+  Etapa 5: Razones y proporciones
+  Etapa 6: Potenciación
+  Etapa 7: Radicación
+  Etapa 8: Logaritmos básicos
+  Etapa 9: Sucesiones numéricas
+  Etapa 10: Evaluación acumulativa
+
+Nivel 2: Álgebra Elemental
+Nivel 3: Geometría Analítica
+Nivel 4: Trigonometría
+Nivel 5: Cálculo Diferencial
+Nivel 6: Cálculo Integral
+Nivel 7: Ecuaciones Diferenciales
+Nivel 8: Análisis Real
+Nivel 9: Análisis Complejo
+Nivel 10: Doctorado en Matemáticas (Investigación en Análisis)

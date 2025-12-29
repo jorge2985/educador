@@ -1,0 +1,21 @@
+Nivel 1: Introducción a las Variables
+  Etapa 1: Números naturales y enteros
+  Etapa 2: Operaciones básicas
+  Etapa 3: Introducción a las variables
+  Etapa 4: Expresiones algebraicas
+  Etapa 5: Ecuaciones lineales simples
+  Etapa 6: Resolución de problemas
+  Etapa 7: Propiedades de igualdad
+  Etapa 8: Aplicaciones prácticas
+  Etapa 9: Sistemas simples
+  Etapa 10: Evaluación acumulativa
+
+Nivel 2: Ecuaciones Lineales
+Nivel 3: Polinomios
+Nivel 4: Factorización
+Nivel 5: Ecuaciones Cuadráticas
+Nivel 6: Números Complejos
+Nivel 7: Álgebra Abstracta
+Nivel 8: Teoría de Grupos
+Nivel 9: Álgebra Lineal Avanzada
+Nivel 10: Doctorado en Álgebra (Teoría de Anillos, Campos)

@@ -1,0 +1,67 @@
+backend/
+├── cmd/app/main.go
+├── cmd/app/wire.go
+├── internal/domain/user/entity.go
+├── internal/domain/user/repository.go
+├── internal/domain/user/service.go
+├── internal/domain/learning/area.go
+├── internal/domain/learning/level.go
+├── internal/domain/learning/stage.go
+├── internal/domain/learning/unit.go
+├── internal/domain/learning/evaluation.go
+├── internal/domain/payment/subscription.go
+├── internal/domain/ai/content_generation.go
+├── internal/application/user/create_user.go
+├── internal/application/user/authenticate.go
+├── internal/application/user/update_role.go
+├── internal/application/learning/start_unit.go
+├── internal/application/learning/complete_stage.go
+├── internal/application/learning/take_evaluation.go
+├── internal/application/learning/unlock_level.go
+├── internal/application/payment/create_subscription.go
+├── internal/application/payment/handle_webhook.go
+├── internal/application/ai/generate_content.go
+├── internal/application/ai/validate_content.go
+├── internal/infrastructure/persistence/postgres/connection.go
+├── internal/infrastructure/persistence/postgres/user_repository_impl.go
+├── internal/infrastructure/persistence/postgres/learning_repository_impl.go
+├── internal/infrastructure/persistence/postgres/payment_repository_impl.go
+├── internal/infrastructure/persistence/postgres/migrations/
+│   ├── 001_initial_schema.up.sql
+│   ├── 001_initial_schema.down.sql
+│   ├── 002_add_ai_content.up.sql
+│   └── ...
+├── internal/infrastructure/api/handlers/auth_handler.go
+├── internal/infrastructure/api/handlers/user_handler.go
+├── internal/infrastructure/api/handlers/learning_handler.go
+├── internal/infrastructure/api/handlers/payment_handler.go
+├── internal/infrastructure/api/handlers/admin_handler.go
+├── internal/infrastructure/api/handlers/ai_handler.go
+├── internal/infrastructure/api/middleware/auth.go
+├── internal/infrastructure/api/middleware/rate_limit.go
+├── internal/infrastructure/api/middleware/logging.go
+├── internal/infrastructure/api/middleware/recovery.go
+├── internal/infrastructure/api/router.go
+├── internal/infrastructure/external/stripe/client.go
+├── internal/infrastructure/external/mercadopago/client.go
+├── internal/infrastructure/external/openai/client.go
+├── internal/infrastructure/external/firebase/client.go
+├── pkg/config/config.go
+├── pkg/logger/logger.go
+├── pkg/jwt/jwt.go
+├── pkg/validator/validator.go
+├── pkg/response/response.go
+├── api/swagger.yaml
+├── deployments/docker/Dockerfile
+├── deployments/docker/docker-compose.yml
+├── deployments/kubernetes/manifests/deployment.yaml
+├── deployments/kubernetes/manifests/service.yaml
+├── deployments/kubernetes/manifests/ingress.yaml
+├── scripts/migrate.sh
+├── scripts/seed.sh
+├── scripts/test.sh
+├── go.mod
+├── go.sum
+├── .env.example
+├── Makefile
+└── README.md

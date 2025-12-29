@@ -1,0 +1,84 @@
+frontend/
+├── lib/main.dart                                                               ✅
+├── lib/app.dart                                                                ✅
+├── lib/src/core/constants/app_constants.dart                                   ✅
+├── lib/src/core/constants/route_constants.dart                                 [ ]
+├── lib/src/core/errors/failures.dart                                           [ ]
+├── lib/src/core/themes/app_theme.dart                                          ✅
+├── lib/src/core/themes/dark_theme.dart                                         [ ]
+├── lib/src/core/themes/light_theme.dart                                        [ ]
+├── lib/src/core/utils/validators.dart                                          [ ]
+├── lib/src/core/utils/formatters.dart                                          [ ]
+├── lib/src/core/utils/date_utils.dart                                          [ ]
+├── lib/src/core/widgets/loading_indicator.dart                                 ✅
+├── lib/src/core/widgets/custom_button.dart                                     ✅
+├── lib/src/core/widgets/custom_text_field.dart                                 [ ]
+├── lib/src/core/widgets/error_widget.dart                                      ✅
+├── lib/src/data/datasources/local/local_datasource.dart                        [ ]
+├── lib/src/data/datasources/remote/api_client.dart                             [ ]
+├── lib/src/data/datasources/remote/auth_datasource.dart                        [ ]
+├── lib/src/data/datasources/remote/learning_datasource.dart                    [ ]
+├── lib/src/data/models/user_model.dart                                         [ ]
+├── lib/src/data/models/area_model.dart                                         [ ]
+├── lib/src/data/models/level_model.dart                                        [ ]
+├── lib/src/data/models/progress_model.dart                                     [ ]
+├── lib/src/data/models/payment_model.dart                                      [ ]
+├── lib/src/data/repositories/auth_repository_impl.dart                         [ ]
+├── lib/src/data/repositories/learning_repository_impl.dart                     [ ]
+├── lib/src/data/repositories/payment_repository_impl.dart                      [ ]
+├── lib/src/data/service_locator.dart                                           ✅
+├── lib/src/domain/entities/user.dart                                           [ ]
+├── lib/src/domain/entities/learning_area.dart                                  [ ]
+├── lib/src/domain/entities/learning_progress.dart                              [ ]
+├── lib/src/domain/repositories/auth_repository.dart                            [ ]
+├── lib/src/domain/repositories/learning_repository.dart                        [ ]
+├── lib/src/domain/repositories/payment_repository.dart                         [ ]
+├── lib/src/domain/usecases/login_user.dart                                     [ ]
+├── lib/src/domain/usecases/register_user.dart                                  [ ]
+├── lib/src/domain/usecases/get_learning_areas.dart                             [ ]
+├── lib/src/domain/usecases/start_unit.dart                                     [ ]
+├── lib/src/domain/usecases/unlock_premium.dart                                 [ ]
+├── lib/src/presentation/features/auth/bloc/auth_bloc.dart                      ✅
+├── lib/src/presentation/features/auth/bloc/auth_event.dart                     ✅
+├── lib/src/presentation/features/auth/bloc/auth_state.dart                     ✅
+├── lib/src/presentation/features/auth/pages/login_page.dart                    ✅
+├── lib/src/presentation/features/auth/pages/register_page.dart                 ✅
+├── lib/src/presentation/features/auth/pages/forgot_password_page.dart          ✅
+├── lib/src/presentation/features/auth/widgets/auth_form.dart                   ✅
+├── lib/src/presentation/features/auth/auth_injection.dart                      ✅
+├── lib/src/presentation/features/dashboard/bloc/dashboard_bloc.dart            [ ]
+├── lib/src/presentation/features/dashboard/pages/dashboard_page.dart           ✅
+├── lib/src/presentation/features/dashboard/widgets/stats_card.dart             [ ]
+├── lib/src/presentation/features/dashboard/widgets/learning_path_card.dart     [ ]
+├── lib/src/presentation/features/learning/bloc/learning_bloc.dart              [ ]
+├── lib/src/presentation/features/learning/pages/learning_home.dart             ✅
+├── lib/src/presentation/features/learning/pages/area_detail.dart               ✅
+├── lib/src/presentation/features/learning/pages/level_detail.dart              [ ]
+├── lib/src/presentation/features/learning/pages/unit_page.dart                 [ ]
+├── lib/src/presentation/features/learning/pages/evaluation_page.dart           [ ]
+├── lib/src/presentation/features/learning/widgets/level_progress.dart          [ ]
+├── lib/src/presentation/features/learning/widgets/stage_grid.dart              [ ]
+├── lib/src/presentation/features/profile/bloc/profile_bloc.dart                [ ]
+├── lib/src/presentation/features/profile/pages/profile_page.dart               ✅
+├── lib/src/presentation/features/profile/pages/settings_page.dart              [ ]
+├── lib/src/presentation/features/payments/bloc/payment_bloc.dart               [ ]
+├── lib/src/presentation/features/payments/pages/pricing_page.dart              [ ]
+├── lib/src/presentation/features/payments/pages/payment_webview.dart           [ ]
+├── lib/src/presentation/features/admin/bloc/admin_bloc.dart                    [ ]
+├── lib/src/presentation/features/admin/pages/admin_dashboard.dart              [ ]
+├── lib/src/presentation/features/admin/pages/content_manager.dart              [ ]
+├── lib/src/presentation/features/onboarding/pages/welcome_page.dart            ✅
+├── lib/src/presentation/features/onboarding/pages/area_selection.dart          [ ]
+├── lib/src/presentation/routes/app_router.dart                                 ✅
+├── lib/src/presentation/routes/route_guards.dart                               ✅
+├── lib/src/presentation/shared/animations/fade_transition.dart                 ✅
+├── lib/src/presentation/shared/animations/slide_transition.dart                ✅
+├── lib/src/presentation/shared/dialogs/confirmation_dialog.dart                ✅
+├── lib/src/presentation/shared/dialogs/error_dialog.dart                       ✅
+├── lib/src/presentation/shared/dialogs/success_dialog.dart                     ✅
+├── pubspec.yaml                                                                ✅
+├── pubspec.lock                                                                [ ]
+├── .gitignore                                                                  [ ]
+├── analysis_options.yaml                                                       [ ]
+├── README.md                                                                   [ ]
+└── CHANGELOG.md                                                                [ ]

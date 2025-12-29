@@ -1,0 +1,21 @@
+Nivel 1: Introducción a la Filosofía
+  Etapa 1: ¿Qué es filosofar?
+  Etapa 2: Filosofía antigua
+  Etapa 3: Sócrates, Platón, Aristóteles
+  Etapa 4: Lógica aristotélica
+  Etapa 5: Ética básica
+  Etapa 6: Metafísica inicial
+  Etapa 7: Epistemología básica
+  Etapa 8: Filosofía medieval
+  Etapa 9: Transición a la modernidad
+  Etapa 10: Evaluación acumulativa
+
+Nivel 2: Filosofía Moderna
+Nivel 3: Filosofía Contemporánea
+Nivel 4: Ética Avanzada
+Nivel 5: Filosofía Política
+Nivel 6: Filosofía de la Ciencia
+Nivel 7: Filosofía del Lenguaje
+Nivel 8: Filosofía de la Mente
+Nivel 9: Corrientes Actuales
+Nivel 10: Doctorado en Filosofía (Investigación Especializada)

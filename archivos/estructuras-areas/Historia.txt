@@ -1,0 +1,21 @@
+Nivel 1: Prehistoria y Edad Antigua
+  Etapa 1: Revolución Neolítica
+  Etapa 2: Primeras civilizaciones
+  Etapa 3: Mesopotamia y Egipto
+  Etapa 4: Grecia Clásica
+  Etapa 5: Roma Antigua
+  Etapa 6: India y China antiguas
+  Etapa 7: Civilizaciones americanas
+  Etapa 8: Imperios clásicos
+  Etapa 9: Transición a la Edad Media
+  Etapa 10: Evaluación acumulativa
+
+Nivel 2: Edad Media
+Nivel 3: Renacimiento
+Nivel 4: Era de los Descubrimientos
+Nivel 5: Revoluciones (Científica, Industrial)
+Nivel 6: Siglo XIX
+Nivel 7: Guerras Mundiales
+Nivel 8: Guerra Fría
+Nivel 9: Mundo Contemporáneo
+Nivel 10: Doctorado en Historia (Metodología Historiográfica)

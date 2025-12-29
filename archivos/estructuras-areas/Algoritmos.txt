@@ -1,0 +1,21 @@
+Nivel 1: Pensamiento Algorítmico
+  Etapa 1: ¿Qué es un algoritmo?
+  Etapa 2: Representación gráfica
+  Etapa 3: Entrada-Proceso-Salida
+  Etapa 4: Variables y constantes
+  Etapa 5: Operadores lógicos
+  Etapa 6: Condicionales simples
+  Etapa 7: Bucles básicos
+  Etapa 8: Diseño de flujos
+  Etapa 9: Pruebas de escritorio
+  Etapa 10: Evaluación acumulativa
+
+Nivel 2: Estructuras de Datos Básicas
+Nivel 3: Algoritmos de Búsqueda
+Nivel 4: Algoritmos de Ordenamiento
+Nivel 5: Complejidad Algorítmica
+Nivel 6: Algoritmos Avanzados
+Nivel 7: Algoritmos Paralelos
+Nivel 8: Algoritmos Probabilísticos
+Nivel 9: Optimización Combinatoria
+Nivel 10: Doctorado en Ciencias de la Computación (Investigación en Algoritmos)

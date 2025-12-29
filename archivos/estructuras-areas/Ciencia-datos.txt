@@ -1,0 +1,21 @@
+Nivel 1: Fundamentos de Datos
+  Etapa 1: ¿Qué es la ciencia de datos?
+  Etapa 2: Tipos de datos
+  Etapa 3: Fuentes de datos
+  Etapa 4: Limpieza básica
+  Etapa 5: Análisis exploratorio
+  Etapa 6: Visualización simple
+  Etapa 7: Estadística descriptiva
+  Etapa 8: Correlación básica
+  Etapa 9: Introducción a Python/R
+  Etapa 10: Evaluación acumulativa
+
+Nivel 2: Estadística Inferencial
+Nivel 3: Machine Learning Básico
+Nivel 4: Aprendizaje Supervisado
+Nivel 5: Aprendizaje No Supervisado
+Nivel 6: Deep Learning
+Nivel 7: Procesamiento de Lenguaje
+Nivel 8: Visión por Computadora
+Nivel 9: Big Data y Cloud
+Nivel 10: Doctorado en Ciencia de Datos (Investigación en IA)

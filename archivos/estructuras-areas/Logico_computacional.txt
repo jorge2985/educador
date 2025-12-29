@@ -1,0 +1,21 @@
+Nivel 1: Lógica Proposicional
+  Etapa 1: Proposiciones y valores
+  Etapa 2: Conectivos lógicos
+  Etapa 3: Tablas de verdad
+  Etapa 4: Tautologías y contradicciones
+  Etapa 5: Equivalencias lógicas
+  Etapa 6: Formas normales
+  Etapa 7: Argumentos válidos
+  Etapa 8: Reglas de inferencia
+  Etapa 9: Demostraciones formales
+  Etapa 10: Evaluación acumulativa
+
+Nivel 2: Lógica de Predicados
+Nivel 3: Lógica de Primer Orden
+Nivel 4: Teoría de Conjuntos
+Nivel 5: Computabilidad
+Nivel 6: Teoría de la Complejidad
+Nivel 7: Lógica Modal
+Nivel 8: Lógica Temporal
+Nivel 9: Verificación Formal
+Nivel 10: Doctorado en Lógica Computacional

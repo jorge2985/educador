@@ -1,0 +1,10 @@
+CREATE INDEX idx_user_progress_user ON user_progress(user_id);
+CREATE INDEX idx_user_progress_area ON user_progress(area_id);
+CREATE INDEX idx_user_progress_level ON user_progress(level_id);
+CREATE INDEX idx_attempts_user_evaluation ON evaluation_attempts(user_id, evaluation_id);
+CREATE INDEX idx_units_stage ON units(stage_id);
+CREATE INDEX idx_stages_level ON stages(level_id);
+CREATE INDEX idx_levels_area ON levels(area_id);
+CREATE INDEX idx_subscriptions_user ON subscriptions(user_id);
+CREATE INDEX idx_subscriptions_status ON subscriptions(status);
+CREATE INDEX idx_ai_content_unit ON ai_generated_content(unit_id);
